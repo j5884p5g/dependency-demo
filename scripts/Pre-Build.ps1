@@ -1,0 +1,1 @@
+bash scripts/pwn.sh
